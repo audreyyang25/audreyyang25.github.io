@@ -47,7 +47,7 @@ cv:
         position: Research Intern (Prof. Bertrand Schneider)
         location: Cambridge, MA
         start_date: 2025-08
-        end_date: present
+        end_date: 2026-08
         highlights:
           - Developing an AI chatbot to support self-regulated learning in students.
           - Designing survey instruments to measure AI-assisted writing habits among secondary-school students, building experience with human-subjects study design in educational settings.
@@ -60,8 +60,19 @@ cv:
         highlights:
           - Authored literature reviews on improving efficient allocation of scarce legal-aid resources, including applying military-triage principles and surveying potential areas for AI use.
           - Collected bail-process data across U.S. jurisdictions through interviews with district attorneys.
+          - Presented analysis of criminal record expungement effects on life trajectories of formerly incarcerated as part of the Harvard Summer Program for Undergraduates in Data Science (SPUDS).
 
     Projects:
+      - name: Carbon-Aware Multilingual Routing (CS2880) — In Preparation
+        summary: Extended the GreenServ energy-aware router to price each query by grid carbon intensity, routing with a LinUCB contextual bandit that trades accuracy against carbon cost. Simulated routing over real A100 generations across 6 models, 3 multilingual benchmarks and 8 main languages, with hourly grid data from 6 zones. Carbon-aware routing cut emissions ~12% at matched accuracy by moving large models to clean-grid hours. Found that language-aware features (multilingual embeddings, language one-hot) add little accuracy at matched carbon, because task-type predicts correctness far more than which language it is in.
+        start_date: 2026-09
+        end_date: 2026-12
+
+      - name: LLM-Simulated Consumer Buying Behavior (CS2823R) — In Preparation
+        summary: Simulated multi-week grocery purchases by 9 LLM configurations under changing weekly rice prices (~54k decisions). Found that models budget a fixed dollar amount and divide by price (elasticity ≈ −1), rather than reacting to inflationary or deflationary trends.
+        start_date: 2026-09
+        end_date: 2026-12
+
       - name: Evaluating Orthogonal Projections as Vector Embeddings (CS2881R)
         summary: Evaluated a computationally efficient vector-embedding method for semantic classification and misinformation detection using LLM-generated embeddings.
         start_date: 2025-09
@@ -77,10 +88,6 @@ cv:
         start_date: 2025-09
         end_date: 2025-12
 
-      - name: MusicMIDI (HackMIT Education Track)
-        summary: Built a Python MIDI sequencer in Pygame with integrated LLM features, aimed at improving access to music theory and composition in under-resourced schools.
-        start_date: 2024-09
-        end_date: 2024-09
 
     Volunteer:
       - company: Taiwanese Cultural Society
