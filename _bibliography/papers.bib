@@ -10,6 +10,18 @@
 % Research
 % ---------------------------------------------------------------------------
 
+@misc{yang2026recompute,
+  category        = {research},
+  abbr            = {CS 2420},
+  title           = {Question-Aware Selective Recompute for Translated KV Caches in Multi-Turn Conversations},
+  author          = {Yang, Audrey and Witzel, Ben and Liu, Katherine and Suo, Wency},
+  year            = {2026},
+  month           = {December},
+  additional_info = {Course project, Harvard CS 2420: Computing at Scale},
+  pdf             = {question-aware-recompute.pdf},
+  abstract        = {When a conversation switches from a small to a large language model, the large model must either re-read the whole history and rebuild the cache cold (slow) or receive the small model's KV cache through a learned translator (fast, but lossy). Recomputing a few positions precisely repairs most of the loss, and the question becomes which positions. Prior work picks tokens the translation likely got wrong independent of the question. We instead rebuild the tokens needed, chosen by rankers trained on human evidence annotations, combined with the chat template's special tokens and a recent-token tail. On every test conversation of ConvFinQA, CoQA and QuAC, our selectors beat recency on all three benchmarks (+1.9/+1.5/+2.1 points), beat our RaReCache reimplementation by 1.4–7.4, and come within 0.2–0.9 points of a full re-read at 0.71–0.88× its time to first token.}
+}
+
 @misc{palyadav2026rice,
   category        = {research},
   abbr            = {CS 2823r},
